@@ -1,1 +1,41 @@
-
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101B35"/>
+      <stop offset="55%" stop-color="#173D72"/>
+      <stop offset="100%" stop-color="#542D91"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00BFEA"/>
+      <stop offset="50%" stop-color="#7655E8"/>
+      <stop offset="100%" stop-color="#F36AA8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="1370" cy="100" r="230" fill="#7655E8" opacity=".16"/>
+  <circle cx="1450" cy="420" r="190" fill="#00BFEA" opacity=".12"/>
+  <circle cx="1050" cy="250" r="300" fill="none" stroke="#FFFFFF" stroke-opacity=".09" stroke-width="2"/>
+  <circle cx="1050" cy="250" r="220" fill="none" stroke="#FFFFFF" stroke-opacity=".08" stroke-width="2"/>
+  <path d="M900 0 L1600 520 M1100 0 L1600 370 M1250 0 L1600 250" stroke="#FFFFFF" stroke-opacity=".06" stroke-width="2"/>
+  <rect x="105" y="76" width="210" height="38" rx="19" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".2"/>
+  <text x="210" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" letter-spacing="3" fill="#8DEBFF">DIGITAL INNOVATION</text>
+  <text x="100" y="225" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-2" fill="#FFFFFF">THE CLOUD LINK</text>
+  <rect x="105" y="252" width="490" height="7" rx="4" fill="url(#accent)"/>
+  <text x="105" y="315" font-family="Arial,sans-serif" font-size="27" fill="#E4F3FF">Connecting Ideas. Creating Technology.</text>
+  <text x="105" y="378" font-family="Arial,sans-serif" font-size="18" fill="#B9CBE5">WEB DEVELOPMENT  •  APP DEVELOPMENT  •  DIGITAL SOLUTIONS</text>
+  <rect x="105" y="415" width="250" height="54" rx="27" fill="url(#accent)"/>
+  <text x="230" y="450" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" letter-spacing="1" fill="#FFFFFF">EXPLORE OUR WORLD ↗</text>
+  <g transform="translate(1260 165)">
+    <circle cx="100" cy="100" r="112" fill="none" stroke="url(#accent)" stroke-width="3" filter="url(#glow)"/>
+    <circle cx="100" cy="100" r="85" fill="#FFFFFF" fill-opacity=".07" stroke="#FFFFFF" stroke-opacity=".25"/>
+    <text x="100" y="120" text-anchor="middle" font-family="Arial,sans-serif" font-size="76" font-weight="bold" fill="#FFFFFF">CL</text>
+    <circle cx="100" cy="-12" r="7" fill="#00BFEA"/>
+    <circle cx="212" cy="100" r="7" fill="#F36AA8"/>
+    <circle cx="100" cy="212" r="7" fill="#7655E8"/>
+  </g>
+  <text x="1490" y="485" text-anchor="end" font-family="Arial,sans-serif" font-size="14" letter-spacing="4" fill="#C5D7F2">INNOVATE • BUILD • CONNECT</text>
+</svg>
