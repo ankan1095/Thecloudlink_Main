@@ -1,0 +1,91 @@
+node_modules/
+dist/
+.cache/
+.tmp/
+tmp_*
+.chrome-*
+*.mp4
+*.mhtml
+video_frames/
+frames_nov9/
+frames_nov9_dense/
+backups/
+*.zip
+.env*
+.DS_Store
+Thumbs.db
+screenshots_*/
+
+
+
+node_modules/
+dist/
+.vite/
+.cache/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+node_modules/
+dist/
+.vite/
+.cache/
+.env
+.env.*
+!.env.example
+qa/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# AI development resources
+.agents/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local testing artifacts
+test-results/
+playwright-report/
+coverage/
+
+# Temporary files
+*.tmp
+*.bak
+
+# AI development resources
+.agents/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local testing artifacts
+test-results/
+playwright-report/
+coverage/
+
+# Temporary files
+*.tmp
+*.bak
